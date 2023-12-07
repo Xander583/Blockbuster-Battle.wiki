@@ -6,6 +6,8 @@ list of each screen, its code and ui (each screen is a sub-section)
 
 ### UI
 
+BB Name2: A label which contains the title of our app, "BlockBuster Battle."
+
 ### Code Blocks
 
 ## Sign In
