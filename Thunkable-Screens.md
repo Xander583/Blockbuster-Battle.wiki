@@ -92,7 +92,41 @@ Button for displaying error messages if something failed to work properly (eg th
 
 ### Blocks
 
-#### 
+#### Variables
+
+##### app
+
+###### currentlySigningUp
+
+Keeps track of if the user is currently signing up (because otherwise they're creating an account). 
+
+###### session email
+
+The currently signing in user's email address. 
+
+###### user id
+
+The user's unique ID, which marks them as a unique user in our RTDB in firebase. 
+
+##### stored
+
+These variables are for both being saved in the app if the player enables the "Save_sw" switch. 
+
+###### email
+
+The active user's email address. 
+
+###### password
+
+The active user's password. 
+
+#### Functions
+
+
+
+#### Other Blocks
+
+
 
 ## Profile Screen
 
