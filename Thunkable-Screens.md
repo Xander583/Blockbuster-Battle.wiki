@@ -122,15 +122,9 @@
 
 #### Functions
 
-
-
 #### Other Blocks
 
-
-
 ## Profile Screen
-
-## Sign In
 
 ### Design
 
@@ -138,15 +132,11 @@
 
 ## Icon Screen
 
-## Sign In
-
 ### Design
 
 ### Blocks
 
 ## Movie Selection
-
-## Sign In
 
 ### Design
 
@@ -154,15 +144,11 @@
 
 ## Personal Score
 
-## Sign In
-
 ### Design
 
 ### Blocks
 
 ## Background Color
-
-## Sign In
 
 ### Design
 
