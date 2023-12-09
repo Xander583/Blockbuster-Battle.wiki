@@ -96,15 +96,15 @@
 
 ##### app
 
-###### currentlySigningUp
+&ensp; ###### currentlySigningUp
 
 &ensp; &ensp; Keeps track of if the user is currently signing up (because otherwise they're creating an account). 
 
-###### session email
+&ensp; ###### session email
 
 &ensp; &ensp; The currently signing in user's email address. 
 
-###### user id
+&ensp; ###### user id
 
 &ensp; &ensp; The user's unique ID, which marks them as a unique user in our RTDB in firebase. 
 
@@ -112,11 +112,11 @@
 
 &ensp; &ensp; These variables are for both being saved in the app if the player enables the "Save_sw" switch. 
 
-###### email
+&ensp; ###### email
 
 &ensp; &ensp; The active user's email address. 
 
-###### password
+&ensp; ###### password
 
 &ensp; &ensp; The active user's password. 
 
