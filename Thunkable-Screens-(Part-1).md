@@ -1,4 +1,4 @@
-# Thunkable Screens
+# Thunkable Screens (Part 1)
 
 &ensp; &ensp; A comprehensive guide to everything on each screen, on both the Design and Blocks tabs
 
@@ -131,24 +131,6 @@
 ### Blocks
 
 ## Icon Screen
-
-### Design
-
-### Blocks
-
-## Movie Selection
-
-### Design
-
-### Blocks
-
-## Personal Score
-
-### Design
-
-### Blocks
-
-## Background Color
 
 ### Design
 
