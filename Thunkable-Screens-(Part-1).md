@@ -122,11 +122,11 @@
 
 ##### &ensp; sign up
 
-&ensp ;&ensp; Attempts to sign a user up based on their inputted information. Has logic to handle if things go wrong. 
+&ensp; &ensp; Attempts to sign a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 ##### &ensp; sign in
 
-&ensp ;&ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
+&ensp; &ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 #### Other Blocks
 
