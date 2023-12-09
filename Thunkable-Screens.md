@@ -94,7 +94,7 @@
 
 #### Variables
 
-##### app
+##### &nbsp; app
 
 ###### &ensp; currentlySigningUp
 
@@ -108,7 +108,7 @@
 
 &ensp; &ensp; The user's unique ID, which marks them as a unique user in our RTDB in firebase. 
 
-##### stored
+##### &nbsp; stored
 
 &ensp; &ensp; These variables are for both being saved in the app if the player enables the "Save_sw" switch. 
 
