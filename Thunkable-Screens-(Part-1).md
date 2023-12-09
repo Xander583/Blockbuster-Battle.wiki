@@ -1,5 +1,3 @@
-# Thunkable Screens (Part 1)
-
 &ensp; &ensp; A comprehensive guide to everything on each screen, on both the Design and Blocks tabs
 
 ## Start
@@ -121,6 +119,14 @@
 &ensp; &ensp; The active user's password. 
 
 #### Functions
+
+##### &ensp; sign up
+
+&ensp ;&ensp; Attempts to sign a user up based on their inputted information. Has logic to handle if things go wrong. 
+
+##### &ensp; sign in
+
+&ensp ;&ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 #### Other Blocks
 
