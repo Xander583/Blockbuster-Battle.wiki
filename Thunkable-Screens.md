@@ -1,6 +1,6 @@
 # Thunkable Screens
 
-&ensp; A comprehensive guide to everything on each screen, on both the Design and Blocks tabs
+&nbsp; A comprehensive guide to everything on each screen, on both the Design and Blocks tabs
 
 ## Start
 
