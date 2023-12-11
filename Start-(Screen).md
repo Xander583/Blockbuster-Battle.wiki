@@ -1,5 +1,3 @@
-&ensp; &ensp; A comprehensive guide to everything on each screen, on both the Design and Blocks tabs. Split into two categories, for sanity's sake. The first part has the first 4 screens, and the second part has the last 3. 
-
 ## Start
 
 ### Design
