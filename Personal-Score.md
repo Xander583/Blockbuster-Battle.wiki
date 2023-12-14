@@ -1,3 +1,5 @@
+The purpose of this screen is to show the user's score from last week. 
+
 # Design
 
 ## Label1 - Label5
