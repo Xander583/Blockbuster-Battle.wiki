@@ -1,5 +1,3 @@
-## Background Color
+# Design
 
-### Design
-
-### Blocks
+# Blocks
