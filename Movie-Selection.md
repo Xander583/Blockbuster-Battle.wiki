@@ -62,7 +62,10 @@
 
 &ensp; &ensp; When the `Profile` button is pressed, navigates to the `Profile Screen`. 
 
-## when `Next` Click
+### when `Next` Click
 
-&ensp; &ensp; 
+&ensp; &ensp; When the `Next` button is pressed, moves to the next category of movies. 
 
+### when `Back` Click
+
+&ensp; &ensp; When the `Back` button is pressed, moves to the previous category of movies. 
