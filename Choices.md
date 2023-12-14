@@ -48,4 +48,4 @@ The purpose of this screen is to show what choices the user has made in each cat
 
 ### when `Reset` Click
 
-&ensp; &ensp; 
+&ensp; &ensp; Clears the user's current movie selections from each category and navigates to `Movie Selection`. 
