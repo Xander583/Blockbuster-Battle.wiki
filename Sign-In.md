@@ -88,32 +88,32 @@
 
 ## Functions
 
-### &ensp; sign up
+### sign up
 
 &ensp; &ensp; Attempts to sign a user up based on their inputted information. Has logic to handle if things go wrong. 
 
-### &ensp; sign in
+### sign in
 
 &ensp; &ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 ## Other Blocks
 
-### &ensp; When `Swap` click
+### When `Swap` click
 
 &ensp; &ensp; Changes the boolean variable that keeps track of whether the user is currently signing up or not, whenever the `Swap` button is pressed. 
 
-### &ensp; When app variable `currentlySigningUp` initializes or changes
+### When app variable `currentlySigningUp` initializes or changes
 
 &ensp; &ensp; Changes the UI for the user depending on whether or not they are currently signing up, or signing in. 
 
-### &ensp; When `Sign In` Opens
+### When `Sign In` Opens
 
 &ensp; &ensp; When signing in, fills in the user's saved login information if they had that option enabled.
 
-### &ensp; When `Sign Up or In` Click
+### When `Sign Up or In` Click
 
 &ensp; &ensp; When the user clicks the button to sign up or in (they're the same button as described earlier), this block calls `sign up` or `sign in` depending on what option is currently selected. 
 
-### &ensp; When `Sign In` Opens
+### When `Sign In` Opens
 
 &ensp; &ensp; Sets up the admob banner when the screen opens (for testing ads, no real ads are used). 
