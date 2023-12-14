@@ -64,8 +64,10 @@ There are no function definitions on this screen.
 
 ## Other Blocks
 
-### When `sign out button`` Click
+### when `sign out button`` Click
+
+&ensp; &ensp; Signs the user out of the app when pressed. 
+
+### when ``check score`` Click
 
 &ensp; &ensp; 
-
-
