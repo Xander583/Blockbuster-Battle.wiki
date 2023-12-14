@@ -98,7 +98,7 @@
 
 ## Other Blocks
 
-### &ensp; When Swap click
+### &ensp; When `Swap` click
 
 &ensp; &ensp; Changes the boolean variable that keeps track of whether the user is currently signing up or not, whenever the `Swap` button is pressed. 
 
