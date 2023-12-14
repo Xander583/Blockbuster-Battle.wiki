@@ -20,6 +20,6 @@
 
 # Blocks
 
-## When Start Button clicked
+## when Start Button clicked
 
 &ensp; &ensp; Block which makes user move to login screen when Start Button button is pressed. 
