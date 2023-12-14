@@ -6,7 +6,7 @@
 
 # Blocks
 
-## When Return Button is clicked
+## When ``Return Button`` is clicked
 
 &ensp; &ensp; Block which makes user move to the Profile Screen
 
