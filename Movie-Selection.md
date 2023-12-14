@@ -1,5 +1,5 @@
-## Movie Selection
+# Movie Selection
 
-### Design
+## Design
 
-### Blocks
+## Blocks
