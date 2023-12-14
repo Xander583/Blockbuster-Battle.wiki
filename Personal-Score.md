@@ -1,5 +1,3 @@
-## Personal Score
+# Design
 
-### Design
-
-### Blocks
+# Blocks
