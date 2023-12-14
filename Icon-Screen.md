@@ -2,7 +2,7 @@
 
 ## Images1-25
 
-&ensp; &ensp; image boxes that hold images of movie moments for users to choose from.
+&ensp; &ensp; Image boxes that hold images of movie moments for users to choose from.
 
 # Blocks
 
