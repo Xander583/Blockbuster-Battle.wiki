@@ -98,22 +98,22 @@
 
 ## Other Blocks
 
-### When `Swap` click
+### when `Swap` click
 
 &ensp; &ensp; Changes the boolean variable that keeps track of whether the user is currently signing up or not, whenever the `Swap` button is pressed. 
 
-### When app variable `currentlySigningUp` initializes or changes
+### when app variable `currentlySigningUp` initializes or changes
 
 &ensp; &ensp; Changes the UI for the user depending on whether or not they are currently signing up, or signing in. 
 
-### When `Sign In` Opens
+### when `Sign In` Opens
 
 &ensp; &ensp; When signing in, fills in the user's saved login information if they had that option enabled.
 
-### When `Sign Up or In` Click
+### when `Sign Up or In` Click
 
 &ensp; &ensp; When the user clicks the button to sign up or in (they're the same button as described earlier), this block calls `sign up` or `sign in` depending on what option is currently selected. 
 
-### When `Sign In` Opens
+### when `Sign In` Opens
 
 &ensp; &ensp; Sets up the admob banner when the screen opens (for testing ads, no real ads are used). 
