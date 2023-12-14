@@ -97,3 +97,23 @@
 &ensp; &ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 ## Other Blocks
+
+### When Swap click
+
+Changes the boolean variable that keeps track of whether the user is currently signing up or not, whenever the `Swap` button is pressed. 
+
+### When app variable `currentlySigningUp` initializes or changes
+
+Changes the UI for the user depending on whether or not they are currently signing up, or signing in. 
+
+### When `Sign In` Opens
+
+When signing in, fills in the user's saved login information if they had that option enabled.
+
+### When `Sign Up or In` Click
+
+When the user clicks the button to sign up or in (they're the same button as described earlier), this block calls `sign up` or `sign in` depending on what option is currently selected. 
+
+### When `Sign In` Opens
+
+Sets up the admob banner when the screen opens (for testing ads, no real ads are used). 
