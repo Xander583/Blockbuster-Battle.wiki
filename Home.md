@@ -5,11 +5,11 @@ Welcome to the Blockbuster-Battle wiki!
 
 [Firebase RTDB Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Firebase-RTDB-Schema)\
 
+[Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)\
+
 [Start Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Start)\
 
 [Sign In Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Sign-In)\
-
-[Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)\
 
 [Profile Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Profile-Screen)\
 
