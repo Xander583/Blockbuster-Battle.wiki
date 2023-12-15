@@ -1,9 +1,10 @@
 Welcome to the Blockbuster-Battle wiki!
 
 # Table of Contents
-[Full-Stack Diagram](https://github.com/Xander583/Blockbuster-Battle/wiki/Full%E2%80%90stack-Diagram)\
 
-[Firebase RTDB Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Firebase-RTDB-Schema)\
+[Full-Stack Diagram](https://github.com/Xander583/Blockbuster-Battle/wiki/Full%E2%80%90stack-Diagram)
+
+[Firebase RTDB Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Firebase-RTDB-Schema)
 
 [Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)\
 
