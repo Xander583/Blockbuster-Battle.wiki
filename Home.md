@@ -1,7 +1,14 @@
 Welcome to the Blockbuster-Battle wiki!
 
 # Table of Contents
-
-(with links, for all the things in our pages; probably don't need this though because there's the sidebar nav)
-
-(may want to put these things into their separate pages?)
+[Full-Stack Diagram](https://github.com/Xander583/Blockbuster-Battle/wiki/Full%E2%80%90stack-Diagram)
+[Firebase RTDB Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Firebase-RTDB-Schema)
+[Start Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Start)
+[Sign In Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Sign-In)
+[Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)
+[Profile Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Profile-Screen)
+[Icon Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Icon-Screen)
+[Movie Selection Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Movie-Selection)
+[Personal Score Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Personal-Score)
+[Movie choices screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Choices)
+[Background Color Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Background-Color)
