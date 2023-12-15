@@ -1,0 +1,1 @@
+draw up diagram of everything in the app: the full-stack
