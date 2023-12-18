@@ -22,6 +22,6 @@ Welcome to the Blockbuster-Battle wiki!
 
 [Personal Score Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Personal-Score)
 
-[Movie choices screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Choices)
+[Movie Choices screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Choices)
 
 [Background Color Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Background-Color)
