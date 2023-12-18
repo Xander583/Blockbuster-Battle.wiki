@@ -1,5 +1,7 @@
 # Design
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/079e8903-b16b-414b-849a-e2f454691cd8)
+
 &ensp; &ensp; The main "title screen" so to speak for our app. 
 
 ## BB Name2
