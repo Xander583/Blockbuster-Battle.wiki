@@ -8,6 +8,8 @@ Welcome to the Blockbuster-Battle wiki!
 
 [Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/707aebeb-d46b-44de-9b6f-e95bf3136c6e)
+
 [Start Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Start)
 
 [Sign In Page](https://github.com/Xander583/Blockbuster-Battle/wiki/Sign-In)
@@ -23,5 +25,3 @@ Welcome to the Blockbuster-Battle wiki!
 [Movie choices screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Choices)
 
 [Background Color Screen](https://github.com/Xander583/Blockbuster-Battle/wiki/Background-Color)
-
-![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/707aebeb-d46b-44de-9b6f-e95bf3136c6e)
