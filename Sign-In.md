@@ -1,5 +1,7 @@
 # Design
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/0a736a1d-789b-4c1f-b383-850a918cad25)
+
 ## BB Name4
 
 &ensp; &ensp; Label with name of app. 
@@ -90,9 +92,13 @@
 
 ### sign up
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/a5f8f685-2262-4956-b8cd-46bc3368958d)
+
 &ensp; &ensp; Attempts to sign a user up based on their inputted information. Has logic to handle if things go wrong. 
 
 ### sign in
+
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/50f81016-7bc2-46b5-8265-c5bcea2a1ed0)
 
 &ensp; &ensp; Attempts to log a user up based on their inputted information. Has logic to handle if things go wrong. 
 
@@ -104,13 +110,19 @@
 
 ### when app variable `currentlySigningUp` initializes or changes
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/b96c87a3-e36b-4b8e-bbe2-81857087bad4)
+
 &ensp; &ensp; Changes the UI for the user depending on whether or not they are currently signing up, or signing in. 
 
 ### when `Sign In` Opens
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/6ed56eb2-458c-4858-b8ea-dd369d73f9a6)
+
 &ensp; &ensp; When signing in, fills in the user's saved login information if they had that option enabled.
 
 ### when `Sign Up or In` Click
+
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/2d3d34f1-6f79-43e2-ad5d-4d243d7c37b9)
 
 &ensp; &ensp; When the user clicks the button to sign up or in (they're the same button as described earlier), this block calls `sign up` or `sign in` depending on what option is currently selected. 
 
