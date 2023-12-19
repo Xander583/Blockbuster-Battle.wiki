@@ -1,5 +1,7 @@
 # Design
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/9a1ce92e-1757-4d35-83b1-86bdbad2ee01)
+
 ## Images1-25
 
 &ensp; &ensp; Image boxes that hold images of movie moments for users to choose from.
