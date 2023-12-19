@@ -1,3 +1,3 @@
-![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/1d93eedf-e13e-4e2f-8385-0ca17eb5ab2b)
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/1a16e8e2-6bb0-4eb9-b18b-abb830387d47)
 
-The arrows show the flow of information. We have two websites which our python scripts gain our 
+The arrows show the flow of information. We have two websites which our python scripts gain our movie information from. They python scripts parse and sort out all that information, and it also uses the information about the users' selected movies to calculate the leaderboard. These scripts communicate with the google sheets and send information between google sheets and our RTDB in firebase. Thunkable then communicates with firebase to gain all the information it needs. 
