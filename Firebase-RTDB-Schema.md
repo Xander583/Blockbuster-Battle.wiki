@@ -1,7 +1,7 @@
 Our database schema separates users' information, storing details about their names, images, current movies, upcoming movies, and previous movies (if available). Also, there's a section for the leaderboard, keeping track of users' scores and names.
 
-`
 
+```
 {
 
   "users": {
@@ -263,5 +263,4 @@ Our database schema separates users' information, storing details about their na
   ]
 
 }
-
-`
+```
