@@ -24,6 +24,10 @@ The purpose of this screen is to show what choices the user has made in each cat
 
 &ensp; &ensp; Button which, when pressed, brings the user back to `Profile Screen`. 
 
+## toLeaders
+
+&ensp; &ensp; Button which, when pressed, brings the user to the `Leaderboard` screen. 
+
 # Blocks
 
 ## Variables
@@ -47,6 +51,10 @@ The purpose of this screen is to show what choices the user has made in each cat
 &ensp; &ensp; When the screen first opens, sets all the text labels to the user's movie selections from each category for the week. 
 
 ![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/5f04b257-d970-43b8-8dc6-039239ab4ddd)
+
+### when `toLeaders` Click
+
+&ensp; &ensp; When the `toLeaders` button is pressed, navigates to `Leaderboard`. 
 
 ### when `Back to profile1` Click
 
