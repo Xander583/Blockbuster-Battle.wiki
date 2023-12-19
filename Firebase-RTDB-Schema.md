@@ -5,7 +5,7 @@ Our database schema separates users' information, storing details about their na
 
   "users": {
 
-    "CjkU4zOr90OSHgYxyiIZ9va7kiD3": {
+      "CjkU4zOr90OSHgYxyiIZ9va7kiD3": {
 
       "image": "mattdamianmartian.webp",
 
