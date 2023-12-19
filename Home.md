@@ -2,11 +2,15 @@ Welcome to the Blockbuster-Battle wiki!
 
 # Table of Contents
 
+## Overview
+
 [Full-Stack Diagram](https://github.com/Xander583/Blockbuster-Battle/wiki/Full%E2%80%90stack-Diagram)
 
 [Firebase RTDB Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Firebase-RTDB-Schema)
 
 [Scripting Schema](https://github.com/Xander583/Blockbuster-Battle/wiki/Scripting-Schema)
+
+## Thunkable Screens
 
 ![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/707aebeb-d46b-44de-9b6f-e95bf3136c6e)
 
