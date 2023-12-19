@@ -2,6 +2,8 @@ The purpose of this screen is to show the user's score from last week.
 
 # Design
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/9eccc0fe-c741-4fff-a82f-2b11bc417fa7)
+
 ## Label1 - Label5
 
 &ensp; &ensp; Labels marking 1-5, the numbers of each category of movie. 
@@ -42,11 +44,15 @@ The purpose of this screen is to show the user's score from last week.
 
 &ensp; &ensp; Takes in a movie choice, and sets `row` to the row (in the data sources with the movies) that the given movie choice is in. 
 
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/e83dc01a-6084-4a7b-99db-f433236dc8db)
+
 ## Other Blocks
 
 ### when `Personal Score` Opens
 
 &ensp; &ensp; Sets the background color of the screen according to what the user had previously chose. 
+
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/71f79a4e-433f-4040-b1ff-492f05ef6e30)
 
 ### when `Back to profile` Clicked
 
@@ -55,3 +61,5 @@ The purpose of this screen is to show the user's score from last week.
 ### when `Update` Click
 
 &ensp; &ensp; Refreshes the labels on the screen to match the movie selections and score earned that is in the data source(s). 
+
+![image](https://github.com/Xander583/Blockbuster-Battle/assets/123519150/6ec62e26-1950-46c0-b2fd-daa945b720b2)
