@@ -6,4 +6,4 @@ Uses a google sheets library to makes sure that the movie title information that
 
 ## currentmoviescrape.py
 
-Uses an API called beautifulsoup to scrape a website for movie data. It gets all the movie information, such as box office success, movie titles, and dates. It also has special functionality to parse out unnessasary information in dates (like "st" or "nd" suffixes). 
+Uses an API called beautifulsoup to scrape for movie data. It gets all the movie information, such as box office success, movie titles, and dates, from boxofficemojo and fandango. It also has special functionality to parse out unnessasary information in dates (like "st" or "nd" suffixes). 
